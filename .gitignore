@@ -1,0 +1,4 @@
+machine
+__pycache__
+*.pyc
+model/__init__.py
